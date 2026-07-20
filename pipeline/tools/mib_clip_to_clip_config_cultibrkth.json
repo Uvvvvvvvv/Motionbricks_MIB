@@ -1,0 +1,23 @@
+{
+  "feature_folder": "datasets/motionbricks-avatar08-body/all",
+  "clips": {
+    "cultibrkth": {
+      "id": "biz196__female__cultibrkth_001",
+      "T": 369,
+      "keyframe": 200,
+      "start_anchor": 300,
+      "end_anchor": 60
+    },
+    "surprised": {
+      "id": "biz196__hx__hx_action_surprised_2_long_1",
+      "T": 271,
+      "keyframe": 46,
+      "start_anchor": 62,
+      "end_anchor": 32
+    }
+  },
+  "bridges": [
+    {"a": "cultibrkth", "b": "surprised", "a_start": 300, "b_end": 32}
+  ],
+  "insert_frames": [56]
+}

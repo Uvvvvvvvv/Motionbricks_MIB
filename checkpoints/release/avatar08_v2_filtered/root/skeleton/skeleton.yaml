@@ -1,0 +1,6 @@
+base_name: avatar08body23
+folder: ${data.folder}/features/motion_rep/${motion_rep.name}_fps_${fps}/skeleton
+t_pose: capture
+orig_prefix: ''
+name: avatar08body23
+_target_: pipeline.skeletons.avatar08.Avatar08Body23

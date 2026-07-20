@@ -1,0 +1,48 @@
+{
+  "feature_folder": "datasets/motionbricks-avatar08-body/all",
+  "clips": {
+    "surprised": {
+      "id": "biz196__hx__hx_action_surprised_2_long_1",
+      "T": 271,
+      "keyframe": 46,
+      "start_anchor": 62,
+      "end_anchor": 32
+    },
+    "happy": {
+      "id": "biz196__hx__hx_action_happy_1_long_2",
+      "T": 372,
+      "keyframe": 94,
+      "start_anchor": 121,
+      "end_anchor": 52
+    },
+    "neutral_2": {
+      "id": "biz196__hx__hx_action_neutral_2_long_2",
+      "T": 372,
+      "keyframe": 65,
+      "start_anchor": 111,
+      "end_anchor": 57
+    },
+    "neutral_5": {
+      "id": "biz196__hx__hx_action_neutral_2_long_5",
+      "T": 372,
+      "keyframe": 95,
+      "start_anchor": 190,
+      "end_anchor": 70
+    }
+  },
+  "bridges": [
+    {"a": "surprised", "b": "happy", "a_start": 62, "b_end": 52},
+    {"a": "surprised", "b": "neutral_2", "a_start": 62, "b_end": 57},
+    {"a": "surprised", "b": "neutral_5", "a_start": 62, "b_end": 70},
+    {"a": "happy", "b": "surprised", "a_start": 121, "b_end": 32},
+    {"a": "happy", "b": "neutral_2", "a_start": 121, "b_end": 57},
+    {"a": "happy", "b": "neutral_5", "a_start": 121, "b_end": 70},
+    {"a": "neutral_2", "b": "surprised", "a_start": 111, "b_end": 32},
+    {"a": "neutral_2", "b": "happy", "a_start": 111, "b_end": 52},
+    {"a": "neutral_2", "b": "neutral_5", "a_start": 111, "b_end": 70},
+    {"a": "neutral_5", "b": "surprised", "a_start": 190, "b_end": 32},
+    {"a": "neutral_5", "b": "happy", "a_start": 190, "b_end": 52},
+    {"a": "neutral_5", "b": "neutral_2", "a_start": 190, "b_end": 57}
+  ],
+  "insert_frames": [56]
+}

@@ -1,0 +1,3 @@
+source_dir=out/motionbricks_pose_avatar08_v2_filtered/version_1
+ckpt=model-step=1350000.ckpt
+copied_at=2026-07-20T11:44:38+08:00

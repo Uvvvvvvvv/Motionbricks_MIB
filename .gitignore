@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data & artifacts
+datasets/
+out/
+*.npz
+*.bvh
+*.ckpt
+*.pt
+*.npy
+
+# Upstream / Taiji / docker / secrets
+GR00T-WholeBodyControl/
+taiji_upload_*/
+taiji_submit_*.sh
+taiji_submit_*
+taiji_common/
+docker/
+secrets/
+.env
+.env.*
+*_secret*
+
+# Logs / IDE
+*.log
+wandb/
+wandb.env
+lightning_logs/
+.idea/
+.vscode/
+.DS_Store
+
+# Local large blobs (if present)
+checkpoints/release_assets/
+
+# Track release metadata; allow stats npy under release only
+!checkpoints/
+checkpoints/*
+!checkpoints/release/
+!checkpoints/release/**
+!checkpoints/release/**/*.npy
+checkpoints/release/**/*.ckpt

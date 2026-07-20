@@ -1,0 +1,3 @@
+Filtered pose/root were trained against the FULL avatar08_v2 VQVAE codebook
+(not a separately trained filtered VQVAE). There is no filtered-only VQVAE
+checkpoint; use the full avatar08_v2 VQVAE weights for stage-1.
